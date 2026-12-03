@@ -1,0 +1,176 @@
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2f7;
+    color: #263445;
+    transition: background-color 0.4s ease;
+}
+
+/* Top Header */
+
+.top-bar {
+    width: 100%;
+    min-height: 85px;
+    background-color: #142d4e;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 15px 25px;
+}
+
+.lab-title {
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Student Details at Top Right */
+
+.student-details {
+    position: absolute;
+    top: 13px;
+    right: 25px;
+    background-color: white;
+    color: #142d4e;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-size: 13px;
+    line-height: 1.8;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+/* Main Container */
+
+.container {
+    max-width: 850px;
+    margin: 55px auto;
+    padding: 20px;
+}
+
+/* Student Panel */
+
+.panel {
+    background-color: white;
+    padding: 40px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.tagline {
+    color: #2979b9;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    color: #142d4e;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+#welcome-message {
+    font-size: 17px;
+    margin-bottom: 25px;
+    color: #475569;
+}
+
+p {
+    line-height: 1.7;
+}
+
+/* Student Information */
+
+.student-message {
+    background-color: #f1f6fc;
+    border-left: 5px solid #2979b9;
+    padding: 22px;
+    margin: 20px 0 30px;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.student-message h3 {
+    color: #142d4e;
+    margin-bottom: 15px;
+}
+
+.student-message p {
+    margin: 7px 0;
+    font-size: 15px;
+}
+
+/* Buttons */
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+button {
+    background-color: #2166a5;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 7px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #142d4e;
+    transform: translateY(-2px);
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    margin-top: 25px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* Responsive Layout */
+
+@media (max-width: 650px) {
+
+    .top-bar {
+        min-height: auto;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 15px;
+    }
+
+    .student-details {
+        position: static;
+        align-self: flex-end;
+    }
+
+    .container {
+        margin: 20px auto;
+    }
+
+    .panel {
+        padding: 25px 15px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+}

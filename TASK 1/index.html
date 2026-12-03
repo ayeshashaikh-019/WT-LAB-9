@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 1 - jQuery Student Panel</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Top Header -->
+    <header class="top-bar">
+
+        <div class="lab-title">
+            WEB TECHNOLOGY LAB | LAB 09
+        </div>
+
+        <!-- Student Details - Top Right Corner -->
+        <div class="student-details">
+            <p><strong>NAME:</strong> AYESHA SHAIKH</p>
+            <p><strong>ROLL NO:</strong> 24BSSW022</p>
+        </div>
+
+    </header>
+
+    <!-- Main Student Panel -->
+    <main class="container">
+
+        <section id="student-panel" class="panel">
+
+            <p class="tagline">jQuery Selectors & DOM Manipulation</p>
+
+            <h1 id="panel-heading">
+                Student Information Panel
+            </h1>
+
+            <p id="welcome-message">
+                Welcome to the Student Information Panel!
+            </p>
+
+            <div class="student-message">
+                <h3>Student Information</h3>
+
+                <p><strong>Student Name:</strong> Ayesha Shaikh</p>
+                <p><strong>Roll Number:</strong> 24BSSW022</p>
+                <p><strong>Department:</strong> Computer Science</p>
+                <p><strong>Course:</strong> Web Technology</p>
+            </div>
+
+            <!-- Buttons -->
+            <div class="button-container">
+
+                <button id="change-heading">
+                    Change Heading
+                </button>
+
+                <button id="update-content">
+                    Update HTML Content
+                </button>
+
+                <button id="change-style">
+                    Change Background & Style
+                </button>
+
+                <button id="toggle-text">
+                    Hide Welcome Text
+                </button>
+
+            </div>
+
+        </section>
+
+        <footer>
+            Web Technology Lab - Task 1
+        </footer>
+
+    </main>
+
+    <!-- JavaScript -->
+    <script src="app.js"></script>
+
+</body>
+</html>

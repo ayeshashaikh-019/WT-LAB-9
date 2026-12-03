@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Task 4 - Highest Paid Employee</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Top Header -->
+    <header class="topbar">
+
+        <div class="brand">
+            <h2>EMPLOYEE MANAGEMENT</h2>
+            <p>WEB TECHNOLOGY LAB | LAB 09</p>
+        </div>
+
+        <!-- Student Details - Top Right Corner -->
+        <div class="student-details">
+            <p><strong>NAME:</strong> AYESHA SHAIKH</p>
+            <p><strong>ROLL NO:</strong> 24BSSW022</p>
+        </div>
+
+    </header>
+
+
+    <!-- Main Container -->
+    <main class="container">
+
+        <!-- Page Heading -->
+        <section class="heading-section">
+
+            <p class="tagline">
+                TASK 4 - INDIVIDUAL CHALLENGE
+            </p>
+
+            <h1>Highest-Paid Employee Finder</h1>
+
+            <p>
+                Find the employee who receives the highest salary
+                among all employees.
+            </p>
+
+        </section>
+
+
+        <!-- Challenge Section -->
+        <section class="challenge-section">
+
+            <div class="challenge-heading">
+
+                <div>
+                    <h2>Employee Salary Analysis</h2>
+
+                    <p>
+                        Click the button to find the highest-paid employee.
+                    </p>
+                </div>
+
+                <button type="button" id="find-highest">
+                    Find Highest-Paid Employee
+                </button>
+
+            </div>
+
+
+            <!-- Status Message -->
+            <div id="status-message"
+                 class="status-message"
+                 role="status"
+                 aria-live="polite">
+
+                Click the button to analyze employee salaries.
+
+            </div>
+
+
+            <!-- Highest Paid Employee Result -->
+            <div id="result-card" class="result-card" hidden>
+
+                <div class="result-label">
+                    HIGHEST-PAID EMPLOYEE
+                </div>
+
+                <h2 id="employee-name">
+                    Employee Name
+                </h2>
+
+                <p class="employee-id">
+                    Employee ID: <span id="employee-id"></span>
+                </p>
+
+                <p class="employee-department">
+                    Department: <span id="employee-department"></span>
+                </p>
+
+                <div class="salary-box">
+                    <p>Monthly Salary</p>
+                    <h1 id="employee-salary">Rs. 0</h1>
+                </div>
+
+            </div>
+
+
+            <!-- All Employees Table -->
+            <div class="table-section">
+
+                <h2>All Employee Records</h2>
+
+                <p class="table-description">
+                    The highest-paid employee will be highlighted.
+                </p>
+
+                <div class="table-wrapper">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Employee ID</th>
+                                <th>Employee Name</th>
+                                <th>Department</th>
+                                <th>Salary (PKR)</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="employee-data">
+
+                            <tr>
+                                <td colspan="5" class="empty-message">
+                                    No employee records loaded yet.
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer>
+            Web Technology Lab - Task 4 | Individual Challenge
+        </footer>
+
+    </main>
+
+
+    <!-- JavaScript -->
+    <script src="app.js"></script>
+
+</body>
+</html>

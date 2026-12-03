@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Task 2 - jQuery Shopping Cart</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Top Header -->
+    <header class="topbar">
+
+        <div class="brand">
+            <h2>SHOPPING STORE</h2>
+            <p>WEB TECHNOLOGY LAB | LAB 09</p>
+        </div>
+
+        <!-- Student Details - Top Right Corner -->
+        <div class="student-details">
+            <p><strong>NAME:</strong> AYESHA SHAIKH</p>
+            <p><strong>ROLL NO:</strong> 24BSSW022</p>
+        </div>
+
+    </header>
+
+
+    <!-- Main Content -->
+    <main class="container">
+
+        <section class="heading-section">
+            <p class="tagline">TASK 2 - JQUERY EVENTS & INTERACTIVE CONTENT</p>
+
+            <h1>My Shopping Cart</h1>
+
+            <p>
+                Explore our products and add your favorite items
+                to your shopping cart.
+            </p>
+        </section>
+
+
+        <!-- Product Section -->
+        <section class="product-section">
+
+            <h2>Available Products</h2>
+
+            <div class="product-grid">
+
+                <!-- Product 1 -->
+                <div class="product-card">
+
+                    <div class="product-icon">👗</div>
+
+                    <span class="product-id">P1</span>
+
+                    <h3>LADIES CLOTHES</h3>
+
+                    <p class="price">Rs. 2,500</p>
+
+                    <button
+                        class="add-to-cart"
+                        data-id="P1"
+                        data-name="LADIES CLOTHES"
+                        data-price="2500">
+
+                        Add to Cart
+
+                    </button>
+
+                </div>
+
+
+                <!-- Product 2 -->
+                <div class="product-card">
+
+                    <div class="product-icon">🧒</div>
+
+                    <span class="product-id">P2</span>
+
+                    <h3>CHILDREN CLOTHES</h3>
+
+                    <p class="price">Rs. 1,800</p>
+
+                    <button
+                        class="add-to-cart"
+                        data-id="P2"
+                        data-name="CHILDREN CLOTHES"
+                        data-price="1800">
+
+                        Add to Cart
+
+                    </button>
+
+                </div>
+
+
+                <!-- Product 3 -->
+                <div class="product-card">
+
+                    <div class="product-icon">👔</div>
+
+                    <span class="product-id">P3</span>
+
+                    <h3>MEN CLOTHES</h3>
+
+                    <p class="price">Rs. 3,000</p>
+
+                    <button
+                        class="add-to-cart"
+                        data-id="P3"
+                        data-name="MEN CLOTHES"
+                        data-price="3000">
+
+                        Add to Cart
+
+                    </button>
+
+                </div>
+
+
+                <!-- Product 4 -->
+                <div class="product-card">
+
+                    <div class="product-icon">🍼</div>
+
+                    <span class="product-id">P4</span>
+
+                    <h3>NEW BORN CARE</h3>
+
+                    <p class="price">Rs. 2,200</p>
+
+                    <button
+                        class="add-to-cart"
+                        data-id="P4"
+                        data-name="NEW BORN CARE"
+                        data-price="2200">
+
+                        Add to Cart
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Shopping Cart Section -->
+        <section class="cart-section">
+
+            <div class="cart-heading">
+
+                <div>
+                    <h2>Shopping Cart</h2>
+                    <p>Your selected products appear here.</p>
+                </div>
+
+                <span id="cart-count">0 items</span>
+
+            </div>
+
+
+            <!-- Cart Table -->
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Product Name</th>
+                            <th>Unit Price</th>
+                            <th>Quantity</th>
+                            <th>Subtotal</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="cart-items">
+
+                        <tr>
+                            <td colspan="4" class="empty-cart">
+                                Your cart is empty.
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+
+            <!-- Total Price -->
+            <div class="total-section">
+
+                <h3>Total Amount:</h3>
+
+                <h2 id="total-price">Rs. 0</h2>
+
+            </div>
+
+
+            <!-- Cart Buttons -->
+            <div class="cart-buttons">
+
+                <button id="calculate-total">
+                    Calculate Total
+                </button>
+
+                <button id="clear-cart">
+                    Clear Cart
+                </button>
+
+            </div>
+
+            <p id="cart-message" aria-live="polite">
+                Add products to get started.
+            </p>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer>
+            Web Technology Lab - Task 2 | jQuery Shopping Cart
+        </footer>
+
+    </main>
+
+
+    <!-- JavaScript -->
+    <script src="app.js"></script>
+
+</body>
+</html>

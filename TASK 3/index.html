@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Task 3 - AJAX Employee Records</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Top Header -->
+    <header class="topbar">
+
+        <div class="brand">
+            <h2>EMPLOYEE MANAGEMENT</h2>
+            <p>WEB TECHNOLOGY LAB | LAB 09</p>
+        </div>
+
+        <!-- Student Details - Top Right Corner -->
+        <div class="student-details">
+            <p><strong>NAME:</strong> AYESHA SHAIKH</p>
+            <p><strong>ROLL NO:</strong> 24BSSW022</p>
+        </div>
+
+    </header>
+
+
+    <!-- Main Content -->
+    <main class="container">
+
+        <!-- Page Heading -->
+        <section class="heading-section">
+
+            <p class="tagline">
+                TASK 3 - AJAX DATA FETCHING & DISPLAY
+            </p>
+
+            <h1>Employee Information System</h1>
+
+            <p>
+                Retrieve employee records from a local JSON file
+                using jQuery AJAX without refreshing the webpage.
+            </p>
+
+        </section>
+
+
+        <!-- Employee Records Section -->
+        <section class="employee-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <h2>Employee Records</h2>
+
+                    <p>
+                        Click the button below to load employee information.
+                    </p>
+                </div>
+
+                <button type="button" id="load-employees">
+                    Load Employees
+                </button>
+
+            </div>
+
+
+            <!-- Loading / Success / Error Message -->
+            <div id="status-message" class="status-message"
+                 role="status" aria-live="polite">
+
+                Click "Load Employees" to retrieve the records.
+
+            </div>
+
+
+            <!-- Employee Table -->
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Employee ID</th>
+                            <th>Employee Name</th>
+                            <th>Department</th>
+                            <th>Salary (PKR)</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="employee-data">
+
+                        <tr>
+                            <td colspan="4" class="empty-message">
+                                No employee records loaded yet.
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+
+            <!-- Total Records -->
+            <div class="record-footer">
+
+                <span id="record-count">
+                    Total Employees: 0
+                </span>
+
+                <span>
+                    Data Source: employees.json
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer>
+            Web Technology Lab - Task 3 | AJAX Data Fetching
+        </footer>
+
+    </main>
+
+
+    <!-- JavaScript -->
+    <script src="app.js"></script>
+
+</body>
+</html>

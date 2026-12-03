@@ -1,0 +1,32 @@
+[
+    {
+        "id": "E1",
+        "name": "AYESHA SHAIKH",
+        "department": "IT",
+        "salary": 85000
+    },
+    {
+        "id": "E2",
+        "name": "SALEHA MUGHAL",
+        "department": "Human Resources",
+        "salary": 70000
+    },
+    {
+        "id": "E3",
+        "name": "RAMEEN WASEEM",
+        "department": "Software Development",
+        "salary": 90000
+    },
+    {
+        "id": "E4",
+        "name": "OSAID ASLAM",
+        "department": "Finance",
+        "salary": 65000
+    },
+    {
+        "id": "E5",
+        "name": "KHUDEJA SYED",
+        "department": "Marketing",
+        "salary": 75000
+    }
+]
